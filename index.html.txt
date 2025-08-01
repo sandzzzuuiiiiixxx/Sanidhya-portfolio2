@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sanidhya Vashisht | Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="cursor"></div>
+
+  <header class="header-float">
+    <h1 class="glow-text">Sanidhya Vashisht</h1>
+    <p class="subtitle">Creative Developer | AI Explorer | Tech Storyteller</p>
+  </header>
+
+  <section class="about fade-in">
+    <h2>🚀 About Me</h2>
+    <p>
+      I’m a passionate tech enthusiast who loves building expressive digital experiences. From speaker verification systems to interactive web apps, I blend creativity with code. With a strong curiosity in AI, cybersecurity, and clean design, I aspire to create solutions that are not just functional — but impactful.
+    </p>
+  </section>
+
+  <section class="skills fade-in">
+    <h2>🛠️ Skills</h2>
+    <ul class="skills-grid">
+      <li><strong>Frontend:</strong> HTML, CSS, JavaScript, Tailwind</li>
+      <li><strong>Backend:</strong> Node.js, Firebase, Express</li>
+      <li><strong>ML/AI:</strong> Python, NumPy, Pandas, Scikit-learn, GMM, MFCC</li>
+      <li><strong>DevOps:</strong> Git, GitHub, Render</li>
+      <li><strong>Tools:</strong> VS Code, Postman, Canva, Figma</li>
+    </ul>
+  </section>
+
+  <section class="projects fade-in">
+    <h2>🌟 Projects</h2>
+    <div class="project-card hover-card">🎤 <strong>Speaker Verification</strong> <br>MFCC + GMM based system for secure voice authentication</div>
+    <div class="project-card hover-card">🛒 <strong>Shopping Cart Website</strong> <br>JS-based simple e-commerce prototype</div>
+    <div class="project-card hover-card">🌐 <strong>This Portfolio</strong> <br>Animated, minimal & responsive web presence</div>
+  </section>
+
+  <section class="contact fade-in">
+    <h2>📬 Contact</h2>
+    <p>Email: <a href="mailto:Vashishtsanidhya@gmail.com">Vashishtsanidhya@gmail.com</a></p>
+    <p>GitHub: <a href="https://github.com/sandzzzuuiiiiixxx" target="_blank">github.com/sandzzzuuiiiiixxx</a></p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Sanidhya Vashisht • Built with ❤️ & JavaScript</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

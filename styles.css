@@ -1,0 +1,95 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(145deg, #0d1117, #0a0d13);
+  color: #d1d5db;
+  overflow-x: hidden;
+  line-height: 1.6;
+}
+
+a {
+  color: #58a6ff;
+  text-decoration: none;
+}
+
+.header-float {
+  text-align: center;
+  padding: 60px 20px;
+  animation: float 6s ease-in-out infinite;
+}
+
+.glow-text {
+  font-size: 2.8em;
+  color: #58a6ff;
+  text-shadow: 0 0 5px #58a6ff88, 0 0 10px #58a6ff88;
+}
+
+.subtitle {
+  font-size: 1.2em;
+  color: #8b949e;
+  margin-top: 10px;
+}
+
+section {
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 0 20px;
+}
+
+.skills-grid li {
+  margin: 10px 0;
+  background: #161b22;
+  padding: 10px;
+  border-left: 4px solid #58a6ff;
+}
+
+.project-card {
+  background: #161b22;
+  padding: 20px;
+  margin: 15px 0;
+  border-radius: 12px;
+  transition: transform 0.3s ease, background 0.3s;
+  box-shadow: 0 0 10px #21262d;
+  cursor: pointer;
+}
+
+.project-card:hover {
+  transform: scale(1.03);
+  background: #1f6feb33;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #161b22;
+  color: #8b949e;
+}
+
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeIn 1s ease-out forwards;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.cursor {
+  width: 15px;
+  height: 15px;
+  border: 2px solid #58a6ff;
+  border-radius: 50%;
+  position: fixed;
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+  z-index: 10000;
+}
